@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Browse switches, lighting, plug power, energy and indoor and outdoor climate readings.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
